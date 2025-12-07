@@ -1,0 +1,28 @@
+{
+  "name": "vue-next-test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "sideEffects": false,
+  "scripts": {
+    "dev": "cross-env NODE_ENV=development rollup -cw",
+    "build": "rollup -c"
+  },
+  "dependencies": {
+    "vue": "^3.5.25"
+  },
+  "devDependencies": {
+    "@rollup/plugin-alias": "^6.0.0",
+    "@rollup/plugin-commonjs": "^29.0.0",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "cross-env": "^10.1.0",
+    "esbuild": "^0.27.1",
+    "rollup": "^4.53.3",
+    "rollup-plugin-esbuild": "^6.2.1",
+    "rollup-plugin-livereload": "^2.0.5",
+    "rollup-plugin-postcss": "^4.0.2",
+    "rollup-plugin-serve": "^3.0.0",
+    "rollup-plugin-vue": "^6.0.0",
+    "typescript": "^5.9.3"
+  }
+}
