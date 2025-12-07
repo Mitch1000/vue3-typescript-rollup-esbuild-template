@@ -1,4 +1,6 @@
-# vue3-rollup-test
+# vue3-typescript-rollup-template
+
+This a template project for using Vue3 and Typescript with Rollup.
 
 ## Installation
 ```shell script
